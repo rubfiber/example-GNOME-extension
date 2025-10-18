@@ -1,0 +1,8 @@
+{
+  "name": "example",
+  "description": "An example",
+  "uuid": "example@rubfiber.github.io",
+  "shell-version": [
+    "48"
+  ]
+}
